@@ -47,3 +47,14 @@ converter.log*
 
 # One-click update staging directory
 /.update/
+
+# Local AI agent tool configs, skills, and hooks (globally mounted)
+/.agents/
+/.claude/
+/.codebuddy/
+/.codex/
+/.cursor/
+/.dsh/
+/.pi/
+/.qoder/
+/.trae/
